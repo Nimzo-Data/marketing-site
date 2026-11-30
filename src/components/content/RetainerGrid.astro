@@ -36,6 +36,8 @@ const { tiers, rows, fitLabel = ui.fitLabel } = Astro.props;
 
 const upperFirst = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 const lowerFirst = (s: string) => s.charAt(0).toLowerCase() + s.slice(1);
+// French puts a non-breaking space before ":" (see i18n/typography.ts).
+const labelSep = Astro.props.locale === 'fr' ? '\u00a0: ' : ': ';
 ---
 
 <!-- Desktop comparison table -->
@@ -94,7 +96,7 @@ const lowerFirst = (s: string) => s.charAt(0).toLowerCase() + s.slice(1);
               <span class="rt-tick" aria-hidden="true">
                 <svg width="16" height="16" viewBox="0 0 18 18"><circle cx="9" cy="9" r="9" fill="#004f4c" fill-opacity="0.12"/><path d="M5 9.5L7.5 12L13 7" stroke="#004f4c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
               </span>
-              <span>{typeof row.values[i] === 'string' ? `${row.label}: ${lowerFirst(row.values[i] as string)}` : row.label}</span>
+              <span>{typeof row.values[i] === 'string' ? `${row.label}${labelSep}${lowerFirst(row.values[i] as string)}` : row.label}</span>
             </li>
           ))}
       </ul>
