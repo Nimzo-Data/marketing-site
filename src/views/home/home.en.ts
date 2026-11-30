@@ -22,7 +22,7 @@ const copy = {
   processHeading: "How we work.",
   processSteps: [
         { icon: 'video', title: "The discovery call", description: "Free 45-minute conversation. We listen, you talk, we tell you whether we're a fit." },
-        { icon: 'file-text', title: "The proposal", description: "Usually a paid 1–2 week audit. If you already know the scope of an Improve project, we quote it directly." },
+        { icon: 'file-text', title: "The proposal", description: "Usually a paid audit, with the report in 1–2 weeks. If you already know the scope of an Improve project, we quote it directly." },
         { icon: 'code-2', title: "The work", description: "A Build or an Improve project. Weekly updates, bi-weekly demos, async by default." },
         { icon: 'key-round', title: "The handover", description: "Full documentation, a walkthrough session and a first month of support included, so your team owns what we built." },
       ] as Step[],

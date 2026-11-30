@@ -22,7 +22,7 @@ const copy: Copy = {
   processHeading: 'Comment nous travaillons.',
   processSteps: [
     { icon: 'video', title: 'L’appel découverte', description: 'Un échange gratuit de 45 minutes. Vous nous décrivez votre situation, puis nous vous disons si nous sommes la bonne équipe.' },
-    { icon: 'file-text', title: 'La proposition', description: 'Le plus souvent, un audit payant de 1 à 2 semaines. Si le périmètre d’un projet Amélioration est déjà connu, nous le chiffrons directement.' },
+    { icon: 'file-text', title: 'La proposition', description: 'Le plus souvent, un audit payant, avec le rapport en 1 à 2 semaines. Si le périmètre d’un projet Amélioration est déjà connu, nous le chiffrons directement.' },
     { icon: 'code-2', title: 'La réalisation', description: 'Un projet Construction ou Amélioration. Un point chaque semaine, une démonstration toutes les deux semaines, le reste par écrit.' },
     { icon: 'key-round', title: 'La passation', description: 'Documentation complète, présentation commentée et un premier mois de support inclus, pour que votre équipe soit autonome.' },
   ],

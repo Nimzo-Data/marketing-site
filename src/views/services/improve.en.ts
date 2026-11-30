@@ -38,7 +38,7 @@ const copy = {
   waysHeading: "Two ways in.",
   way1Eyebrow: "01 · After our audit",
   way1Title: "The plan is already split into projects.",
-  way1BodyHtml: `The <a href="${href('audit', 'en')}" class="inline-link">audit</a> lists the projects in order and prices the first one, at a fixed price valid for 30 days. It also notes which tasks your team can do itself. You skip the technical call, so work starts when you sign.`,
+  way1BodyHtml: `The <a href="${href('audit', 'en')}" class="inline-link">audit</a> lists the projects in order and prices the first one, at a fixed price valid for 30 days. You skip the technical call, so work starts when you sign.`,
   way2Eyebrow: "02 · You already know the scope",
   way2Title: "You describe it, we quote it.",
   way2Body: "You tell us what needs fixing or adding. We go through it on the discovery call, or a second call if we need to check a few things, then send a fixed-price quote. Both calls are free. If the scope turns out bigger than one project, we say so and recommend an audit first.",

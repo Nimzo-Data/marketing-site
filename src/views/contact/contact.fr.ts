@@ -8,7 +8,7 @@ const copy: Copy = {
     { icon: 'mail', title: 'Réservez un appel ou écrivez-nous', description: 'Choisissez un créneau dans le calendrier, ou envoyez-nous un e-mail.' },
     { icon: 'clipboard-list', title: 'Quelques questions rapides', description: 'En réservant, vous répondez à quelques questions : vos outils, ce qui vous pose problème, qui s’occupe de la data aujourd’hui. Nous préparons l’appel avec vos réponses.' },
     { icon: 'video', title: 'L’appel découverte', description: '45 minutes. Nous vous écoutons, puis nous vous disons franchement si nous pouvons vous aider.' },
-    { icon: 'file-text', title: 'La proposition', description: 'Sous 5 jours ouvrés, si nous pouvons vous aider. Le plus souvent, un audit payant de 1 à 2 semaines. Pour un projet Amélioration au périmètre déjà connu, nous envoyons directement un devis.' },
+    { icon: 'file-text', title: 'La proposition', description: 'Sous 5 jours ouvrés, si nous pouvons vous aider. Le plus souvent, un audit payant, avec le rapport en 1 à 2 semaines. Pour un projet Amélioration au périmètre déjà connu, nous envoyons directement un devis.' },
   ],
   whereBody: 'Basés en France. Nous travaillons à distance dans toute l’Europe, et nous nous déplaçons parfois pour le lancement ou des ateliers sur les gros projets.',
   stepsHeading: 'Comment ça se passe.',

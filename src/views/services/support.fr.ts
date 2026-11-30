@@ -13,6 +13,7 @@ const copy: Copy = {
   ],
   rows: [
     { label: 'Jours de développement', values: [`À la demande, ${day} HT le jour`, '1 jour par mois', '2 jours par mois'] },
+    { label: 'Relecture des modifications de votre équipe', values: ['Jusqu’à 5 par mois', 'Jusqu’à 15 par mois', 'Jusqu’à 30 par mois'] },
     { label: 'Appels', values: ['Un appel de 30 minutes par mois', 'Deux appels d’une heure par mois', 'Jusqu’à 1 heure par semaine'] },
     { label: 'Conseil sur l’architecture, les outils et les priorités', values: [false, false, true] },
     { label: 'Atelier feuille de route avec votre direction', values: [false, false, 'Chaque trimestre, une demi-journée'] },
@@ -38,12 +39,12 @@ const copy: Copy = {
     {
       question: 'Pourquoi des jours, et pas des heures ?',
       answer:
-        'Faire tourner la plateforme est au forfait : surveillance, incidents, rapport mensuel, alertes. Seuls les développements sont plafonnés. Nous les comptons en jours, parce que nous les estimons et les planifions ainsi.',
+        'Faire tourner la plateforme est au forfait : surveillance, incidents, rapport mensuel, alertes. Seuls les développements et les relectures sont plafonnés : les développements en jours, parce que nous les estimons et les planifions ainsi, les relectures en nombre.',
     },
     {
       question: 'Que deviennent les jours non utilisés ?',
       answer:
-        'Les jours de développement inclus sont reportés d’un mois, puis expirent : un jour non utilisé en mars peut servir en avril, pas en mai. Les appels non utilisés ne sont pas reportés. Si vous prévoyez une période calme, passez à l’offre Maintien avec un préavis de 30 jours, puis repassez à l’offre supérieure dès le mois de facturation suivant.',
+        'Les jours de développement inclus sont reportés d’un mois, puis expirent : un jour non utilisé en mars peut servir en avril, pas en mai. Les appels et les relectures non utilisés ne sont pas reportés. Si vous prévoyez une période calme, passez à l’offre Maintien avec un préavis de 30 jours, puis repassez à l’offre supérieure dès le mois de facturation suivant.',
     },
     {
       question: 'Et si un développement prend de l’ampleur ?',
@@ -62,7 +63,8 @@ const copy: Copy = {
     },
     {
       question: 'Notre analyste fait aussi des modifications. Pouvez-vous les relire ?',
-      answer: 'Oui, sur les jours de développement : inclus dans les offres Évolution et Pilotage, ou achetés à la demande dans l’offre Maintien.',
+      answer:
+        'Oui. Chaque offre comprend la relecture des modifications de votre équipe : jusqu’à 5 par mois dans l’offre Maintien, 15 dans l’offre Évolution et 30 dans l’offre Pilotage. Nous vérifions ce que chaque modification change à vos chiffres, à vos accès et à la production. Les modifications relues, et le moment de la relecture (avant ou après la mise en production), se décident avec vous à la signature. Au-delà, les relectures consomment des jours de développement.',
     },
     {
       question: 'Et si notre budget est réduit ?',
@@ -71,13 +73,13 @@ const copy: Copy = {
     },
   ],
   whoHeading: 'À qui s’adresse le Support.',
-  whoBody: 'Aux entreprises qui veulent une plateforme data qui tourne sans recruter de data engineer. Ce que nous construisons vous appartient : vous pouvez le faire tourner sans nous. Si vous préférez que nous restions, nous faisons tourner la plateforme, nous la développons à votre demande ou nous décidons avec vous des priorités data.',
+  whoBody: 'Aux entreprises qui veulent une plateforme data qui tourne sans recruter de data engineer. Ce que nous construisons vous appartient : vous pouvez le faire tourner sans nous. Si votre équipe construit et modifie elle-même la plateforme, chaque offre vous apporte aussi un deuxième regard sur ses modifications. Si vous préférez que nous restions, nous faisons tourner la plateforme, nous la développons à votre demande ou nous décidons avec vous des priorités data.',
   tiersHeading: 'Trois offres.',
   tiersIntro: 'Chaque offre inclut la précédente.',
   tiersNotePrices: 'Prix mensuels en euros, hors taxes (HT).',
   tiersNoteHours: 'Les délais de prise en charge se comptent en heures ouvrées : du lundi au vendredi, 9 h – 18 h, heure de Paris.',
   monthlyHeading: 'Ce que vous voyez chaque mois.',
-  monthlyBody: 'Chaque mois, vous recevez un rapport d’une page. Il indique si les chargements ont réussi et si les données étaient à jour à l’heure prévue, les incidents détectés, les changements annoncés par les éditeurs de vos sources. Il donne aussi l’évolution des coûts BigQuery, les points de vigilance, le prochain chantier recommandé et les jours de développement consommés, le cas échéant.',
+  monthlyBody: 'Chaque mois, vous recevez un rapport d’une page. Il indique si les chargements ont réussi et si les données étaient à jour à l’heure prévue, les incidents détectés, les changements annoncés par les éditeurs de vos sources. Il donne aussi l’évolution des coûts BigQuery, les points de vigilance, le prochain chantier recommandé, les relectures faites et les jours de développement consommés, le cas échéant.',
   promiseLabel: 'Notre engagement',
   promiseBody: 'Si quelque chose que nous surveillons tombe en panne, c’est nous qui vous prévenons en premier. Les alertes arrivent automatiquement dans un canal partagé avec vous.',
   changeHeading: 'Les jours de développement.',
@@ -86,7 +88,7 @@ const copy: Copy = {
     `Chaque développement est estimé avant de commencer, mise à jour de la documentation comprise.`,
     `Si un développement s’avère plus gros que prévu, nous nous arrêtons et vous prévenons avant de dépasser l’estimation. Vous choisissez : continuer le mois suivant, ajouter des jours, réduire le périmètre, ou en faire un projet <a href="${href('improve', 'fr')}" class="inline-link">Amélioration</a>.`,
     `Les jours supplémentaires sont facturés ${day} HT le jour, après votre accord préalable.`,
-    `Les jours inclus non utilisés sont reportés d’un mois, puis expirent. Les appels non utilisés ne sont pas reportés.`,
+    `Les jours inclus non utilisés sont reportés d’un mois, puis expirent. Les appels et les relectures non utilisés ne sont pas reportés.`,
     `Un appel qui devient une séance de travail compte comme du développement.`,
     `Les nouveaux chantiers, comme un nouveau domaine métier, un nouvel outil de BI ou une migration, sont des projets <a href="${href('improve', 'fr')}" class="inline-link">Amélioration</a>.`,
   ],

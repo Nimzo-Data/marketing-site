@@ -10,6 +10,7 @@ const copy = {
 ],
   rows: [
   { label: 'Change work', values: [`On demand, ${eur(prices.support.extraDay, 'en')} a day`, '1 day a month', '2 days a month'] },
+  { label: "Reviews of your team's changes", values: ['Up to 5 a month', 'Up to 15 a month', 'Up to 30 a month'] },
   { label: 'Calls', values: ['One 30-minute call a month', 'Two 1-hour calls a month', 'Up to 1 hour a week'] },
   { label: 'Architecture, vendor and priority decisions', values: [false, false, true] },
   { label: 'Roadmap session with your leadership team', values: [false, false, 'Quarterly, half a day'] },
@@ -35,12 +36,12 @@ const copy = {
   {
     question: 'Why days, not hours?',
     answer:
-      'Running the platform is priced on outcomes: monitoring, incidents, the monthly report, and hearing it from us first. None of that is counted in time. Only change work has a cap, and we count it in days because that is how we estimate and plan changes.',
+      'Running the platform is priced on outcomes: monitoring, incidents, the monthly report, and hearing it from us first. None of that is counted in time. Only change work and reviews have a cap: change work in days, because that is how we estimate and plan changes, and reviews by number.',
   },
   {
     question: 'What happens to unused days?',
     answer:
-      "Included change days carry over one month, then expire: a day left unused in March can be used in April, not in May. Unused calls don't carry over. If you expect a quiet stretch, move down to Run with 30 days' notice and move back up from the next billing month.",
+      "Included change days carry over one month, then expire: a day left unused in March can be used in April, not in May. Unused calls and reviews don't carry over. If you expect a quiet stretch, move down to Run with 30 days' notice and move back up from the next billing month.",
   },
   {
     question: 'What if a change grows?',
@@ -59,7 +60,8 @@ const copy = {
   },
   {
     question: 'Our analyst makes changes too. Can you review them?',
-    answer: "Yes, using change days: included on Extend and Lead, or bought on demand on Run.",
+    answer:
+      "Yes. Every tier includes reviews of your team's changes: up to 5 a month on Run, 15 on Extend and 30 on Lead. We check what each change does to your figures, your access and production. Which changes we review, and whether before or after they go live, we agree with you when you sign. Beyond your quota, reviews use change days.",
   },
   {
     question: 'What if our budget gets cut?',
@@ -68,13 +70,13 @@ const copy = {
   },
 ],
   whoHeading: "Who Support is for.",
-  whoBody: "For companies that want their data platform kept healthy without hiring a data engineer. You own what we build and can run it without us. Support is for when you want us to stay: to keep it running, to change it as your questions change, or to lead your data decisions with you.",
+  whoBody: "For companies that want their data platform kept healthy without hiring a data engineer. You own what we build and can run it without us. If your team builds and changes the platform itself, every tier also gives you a second pair of eyes on its changes. Support is for when you want us to stay: to keep it running, to change it as your questions change, or to lead your data decisions with you.",
   tiersHeading: "Three tiers.",
   tiersIntro: "Each tier includes everything in the one before.",
   tiersNotePrices: "Monthly prices, excluding VAT.",
   tiersNoteHours: "Response times count in business hours: Monday to Friday, 9:00 to 18:00 Paris time.",
   monthlyHeading: "What you see each month.",
-  monthlyBody: "Every tier gets a one-page report each month: runs succeeded, freshness on time, incidents caught, changes announced by your source vendors, BigQuery cost trend, open risks, the next change we recommend and any change days used.",
+  monthlyBody: "Every tier gets a one-page report each month: runs succeeded, freshness on time, incidents caught, changes announced by your source vendors, BigQuery cost trend, open risks, the next change we recommend, the reviews done and any change days used.",
   promiseLabel: "Our promise",
   promiseBody: "If something we monitor breaks, you hear it from us first. Alerts go to a channel we share with you, automatically.",
   changeHeading: "Change work.",
@@ -83,7 +85,7 @@ const copy = {
     `Every change is estimated before we start, and includes updating the documentation.`,
     `If it turns out bigger, we stop and tell you before going over. You choose: continue next month, add extra days, reduce it, or make it an <a href="${href('improve', 'en')}" class="inline-link">Improve</a> project.`,
     `Extra days cost €1,000 each, agreed in advance.`,
-    `Unused included days carry over one month, then expire. Unused calls don't carry over.`,
+    `Unused included days carry over one month, then expire. Unused calls and reviews don't carry over.`,
     `A call that becomes a working session counts as change work.`,
     `New capabilities, such as a new business domain, a new BI tool or a migration, are <a href="${href('improve', 'en')}" class="inline-link">Improve</a> projects.`,
   ],

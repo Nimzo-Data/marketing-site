@@ -27,7 +27,7 @@ const copy = {
   d22: "Prepared by Antoine Anicotte, Nimzo Data",
   d23Html: `Confidential<br>This document is the property of Verdure and is intended for internal use only.`,
   d24: "Executive Summary",
-  d25: "Nimzo Data conducted a two-week audit of Verdure's data environment, reviewing seven data sources, eight dashboards, and the workflows of three team members involved in data-related tasks.",
+  d25: "Nimzo Data audited Verdure's data environment over two weeks, reviewing seven data sources, eight dashboards, and the workflows of three team members involved in data-related tasks.",
   d26: "The audit identified eight findings:",
   d27Html: [
     `<strong>Revenue figures are unreliable.</strong> No single system contains total reconciled revenue. Shopify, Stripe, GA4, and a manual spreadsheet each show different numbers, and the CFO and Head of Sales disagree on monthly revenue by tens of thousands of euros.`,
@@ -595,7 +595,7 @@ const copy = {
   d301: "Where to go from here.",
   d302: "Ready to start",
   d303: "Book a data platform audit",
-  d304: "1–2 weeks, €3,000 – €5,000. Whatever you run today, you get a verdict on each part of your platform and a fixed price for the next step. You keep the deliverable regardless.",
+  d304: "Report in 1–2 weeks, €3,000 – €5,000. Whatever you run today, you get a verdict on each part of your platform and a fixed price for the next step. You keep the deliverable regardless.",
   d305Html: `See how it works <span class="lead-arrow-icon" aria-hidden="true">&rarr;</span>`,
   d306: "See real results",
   d307: "Case studies",

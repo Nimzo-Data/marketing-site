@@ -8,7 +8,7 @@ const copy = {
         { icon: 'mail', title: "Book a call or email us", description: "Use the calendar above. Or email us if you'd rather write first." },
         { icon: 'clipboard-list', title: "A few short questions", description: "You answer them while booking: your stack, what's changed, who handles data today. The call starts from your situation, not from zero." },
         { icon: 'video', title: "The discovery call", description: "45-minute conversation. We listen, ask questions, tell you whether we're a fit." },
-        { icon: 'file-text', title: "The proposal", description: "Within 5 business days if there's a fit. Usually a paid 1–2 week audit. If you already know the scope of an Improve project, we quote it directly." },
+        { icon: 'file-text', title: "The proposal", description: "Within 5 business days if there's a fit. Usually a paid audit, with the report in 1–2 weeks. If you already know the scope of an Improve project, we quote it directly." },
       ] as Step[],
   whereBody: "Based in France. Working remotely across Europe, with occasional on-site visits for kickoffs or hands-on workshops on larger engagements.",
   stepsHeading: "What happens after you reach out.",

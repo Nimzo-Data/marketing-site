@@ -28,7 +28,7 @@ const copy: Copy = {
   d22: "Préparé par Antoine Anicotte, Nimzo Data",
   d23Html: `Confidentiel<br>Ce document appartient à Verdure et est réservé à un usage interne.`,
   d24: "Synthèse",
-  d25: "Nimzo Data a mené un audit de deux semaines sur l’environnement data de Verdure : sept sources de données, huit tableaux de bord et le travail de trois collaborateurs sur les données.",
+  d25: "Nimzo Data a audité l’environnement data de Verdure sur deux semaines : sept sources de données, huit tableaux de bord et le travail de trois collaborateurs sur les données.",
   d26: "L’audit relève huit constats :",
   d27Html: [
     `<strong>Les chiffres d’affaires ne sont pas fiables.</strong> Aucun système ne contient le chiffre d’affaires total rapproché. Shopify, Stripe, GA4 et un fichier Google Sheets tenu à la main affichent chacun un chiffre différent, et le directeur financier et le directeur commercial ne s’accordent pas sur le chiffre d’affaires mensuel, à plusieurs dizaines de milliers d’euros près.`,
@@ -596,7 +596,7 @@ const copy: Copy = {
   d301: "Et maintenant ?",
   d302: "Prêt à démarrer",
   d303: "Réserver un audit de plateforme data",
-  d304: "1 à 2 semaines, 3 000 – 5 000 € HT. Vous obtenez un verdict sur chaque partie de votre plateforme et un prix fixe pour la suite. Le rapport est à vous, quoi que vous décidiez.",
+  d304: "Rapport en 1 à 2 semaines, 3 000 – 5 000 € HT. Vous obtenez un verdict sur chaque partie de votre plateforme et un prix fixe pour la suite. Le rapport est à vous, quoi que vous décidiez.",
   d305Html: `Voir comment ça se passe <span class="lead-arrow-icon" aria-hidden="true">&rarr;</span>`,
   d306: "Voir des résultats concrets",
   d307: "Études de cas",

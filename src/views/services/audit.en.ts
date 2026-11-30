@@ -60,7 +60,7 @@ const copy = {
   {
     question: 'Our reporting was built with Claude or Cursor. Is that a problem?',
     answer:
-      "No, and it's common. Many of these apps work well for what they were built to do. What we typically find around them: API keys committed to the code and still in the Git history, an app connecting to the production database with full rights, the same metric computed two different ways on two screens, test orders counted in revenue, no tests on the figures, and changes pushed straight to production with no review. Most of it is quick to fix once it's written down, and the audit ranks it so the dangerous items get fixed first.",
+      "No, and it's common. Many of these apps work well for what they were built to do. What we typically find around them: API keys committed to the code and still in the Git history, an app connecting to the production database with full rights, the same metric computed two different ways on two screens, test orders counted in revenue, no tests on the figures, and changes pushed straight to production with no review. The audit ranks it so the dangerous items get fixed first.",
   },
   {
     question: 'Will you tell us to move to Google Cloud?',
@@ -100,14 +100,14 @@ const copy = {
   walkItemsHtml: [
     `<strong>Summary for leadership.</strong> One page: the overall verdict, the critical risks, what to do first.`,
     `<strong>Current-state map.</strong> Sources, pipelines, tables, reports, schedules and owners.`,
-    `<strong>Ranked findings.</strong> Each one by severity, with the evidence and the fix.`,
+    `<strong>Ranked findings.</strong> Each one by severity, with the evidence and what to change.`,
     `<strong>Numbers check.</strong> Headline figures recomputed and compared with your reports.`,
     `<strong>A verdict on each part.</strong> Collection, warehouse, modeling, BI and AI: keep, fix, add or replace.`,
     `<strong>Recommendation call.</strong> Then 14 days of follow-up questions.`,
   ],
   nextStepTitle: "Plus the next step, priced",
   nextBuildBody: "Target architecture, tool choice with the reasoning, a 12-month cost, and a fixed-price build proposal.",
-  nextImproveBody: "The projects in order, the first at a fixed price valid 30 days, and what your team can do itself.",
+  nextImproveBody: "The projects in order, each with its goal and size, and the first at a fixed price valid 30 days.",
   processHeading: "How an audit runs.",
   processSteps: [
         { icon: 'video', title: "Kickoff & access", description: "Kickoff call, then read-only access to your code, database, BI tool and sources." },
@@ -119,7 +119,7 @@ const copy = {
   pricingHeading: "Pricing.",
   pricingLabel: "Fixed price",
   pricingAmount: `${eurRange(prices.audit.min, prices.audit.max, 'en')} excl. VAT`,
-  pricingSub: "1–2 weeks, paid 100% upfront: we invoice when you sign, and work starts once it's paid. Where you land in this range depends on the number of sources and the number of metrics to recompute.",
+  pricingSub: "1–2 weeks from kickoff to report. Most of that time fits around your team: access, a few interviews, a couple of check-ins. Paid 100% upfront: we invoice when you sign, and work starts once it's paid. Where you land in this range depends on the number of sources and the number of metrics to recompute.",
   leadsHeading: "Where this leads.",
   leadsIntro: "The verdicts decide the next step. An audit is also a real deliverable on its own.",
   notFitHeading: "When this isn't the right fit.",
@@ -130,9 +130,9 @@ const copy = {
   ],
   faqHeading: "Common questions.",
   metaTitle: "Data Platform Audit | Nimzo Data",
-  metaDescription: "A paid 1–2 week audit of whatever your reporting runs on: findings ranked by severity, a verdict on each part of your platform, and a fixed price for the next step. Yours to keep either way.",
+  metaDescription: "A paid audit of whatever your reporting runs on, with the report in 1–2 weeks: findings ranked by severity, a verdict on each part of your platform, and a fixed price for the next step. Yours to keep either way.",
   heroTitle: "Before you build or fix anything,<br>find out what your numbers run on.",
-  heroSubtitle: "A 1–2 week paid audit of whatever you run today, from spreadsheets to a warehouse someone left behind. You leave with a verdict on each part of your platform, from data collection to dashboards, and a fixed price for the next step. Yours to keep either way.",
+  heroSubtitle: "A paid audit of whatever you run today, from spreadsheets to a warehouse someone left behind. Within 1–2 weeks, you have a verdict on each part of your platform, from data collection to dashboards, and a fixed price for the next step. Yours to keep either way.",
   thFrom: "Your setup",
   thLook: "What we look at first",
   thSample: "Sample",
@@ -151,7 +151,7 @@ const copy = {
   leadImproveLink: "See Improve",
   leadNothingEyebrow: "Your team takes it from here",
   leadNothingTitle: "The audit alone",
-  leadNothingBody: "The report is yours. Your team or another provider can execute it, and the ranked findings tell them where to start. If the platform is in good enough shape, we can also support it.",
+  leadNothingBody: "The report is yours. Your team or another provider can execute it, and the ranked findings tell them where to start. If your team does the work, every Support tier includes reviews of its changes, once the platform is in good enough shape.",
 };
 
 export type Copy = typeof copy;

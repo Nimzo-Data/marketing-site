@@ -39,7 +39,7 @@ const copy: Copy = {
     {
       question: 'Pourquoi l’audit est-il payant ?',
       answer:
-        'Parce que nous y passons 1 à 2 semaines et que vous recevez un rapport écrit : une cartographie de ce qui tourne chez vous, des constats classés par gravité, un verdict sur chaque partie de votre plateforme et un prix fixe pour la suite. Si vous ne continuez pas avec nous, un autre prestataire peut s’en servir.',
+        'Parce que c’est un vrai travail, avec un livrable écrit : une cartographie de ce qui tourne chez vous, des constats classés par gravité, un verdict sur chaque partie de votre plateforme et un prix fixe pour la suite. Si vous ne continuez pas avec nous, un autre prestataire peut s’en servir.',
     },
     {
       question: 'Pourquoi pas un devis direct ?',
@@ -59,7 +59,7 @@ const copy: Copy = {
     {
       question: 'Notre reporting a été fait avec Claude ou Cursor. Est-ce un problème ?',
       answer:
-        'Non, et c’est courant. Beaucoup de ces applications font très bien ce pour quoi elles ont été créées. Ce que nous trouvons souvent : des clés d’API dans le code et toujours dans l’historique Git, une application connectée à la base de production avec tous les droits, des changements poussés en production sans relecture. Côté chiffres, un même indicateur calculé de deux façons sur deux écrans, des commandes de test comptées dans le chiffre d’affaires, aucun test. L’essentiel se corrige vite une fois écrit noir sur blanc. L’audit classe les constats par gravité, pour corriger les plus dangereux d’abord.',
+        'Non, et c’est courant. Beaucoup de ces applications font très bien ce pour quoi elles ont été créées. Ce que nous trouvons souvent : des clés d’API dans le code et toujours dans l’historique Git, une application connectée à la base de production avec tous les droits, des changements poussés en production sans relecture. Côté chiffres, un même indicateur calculé de deux façons sur deux écrans, des commandes de test comptées dans le chiffre d’affaires, aucun test. L’audit classe les constats par gravité, pour corriger les plus dangereux d’abord.',
     },
     {
       question: 'Allez-vous nous pousser vers Google Cloud ?',
@@ -99,14 +99,14 @@ const copy: Copy = {
   walkItemsHtml: [
     `<strong>Synthèse pour la direction.</strong> Une page : le verdict global, les risques critiques, ce qu’il faut faire en premier.`,
     `<strong>Cartographie de l’existant.</strong> Sources, pipelines, tables, rapports, traitements planifiés et responsables.`,
-    `<strong>Constats classés.</strong> Chacun par gravité, avec les preuves et la correction.`,
+    `<strong>Constats classés.</strong> Chacun par gravité, avec les preuves et ce qu’il faut changer.`,
     `<strong>Vérification des chiffres.</strong> Les chiffres clés recalculés et comparés à vos rapports.`,
     `<strong>Un verdict pour chaque partie.</strong> Collecte, entrepôt, modélisation, BI et IA : garder, corriger, ajouter ou remplacer.`,
     `<strong>Restitution en visio.</strong> Puis 14 jours pour nous poser vos questions.`,
   ],
   nextStepTitle: 'Et la suite, chiffrée',
   nextBuildBody: 'Architecture cible, choix des outils argumenté, coût sur 12 mois et proposition de construction à prix fixe.',
-  nextImproveBody: 'Les projets dans l’ordre, le premier à prix fixe valable 30 jours, et ce que votre équipe peut faire elle-même.',
+  nextImproveBody: 'Les projets dans l’ordre, chacun avec son objectif et sa taille, le premier à prix fixe valable 30 jours.',
   processHeading: 'Comment se déroule un audit.',
   processSteps: [
     { icon: 'video', title: 'Lancement et accès', description: 'Un appel de lancement, puis un accès en lecture seule à votre code, votre base de données, votre outil de BI et vos sources.' },
@@ -118,7 +118,7 @@ const copy: Copy = {
   pricingHeading: 'Prix.',
   pricingLabel: 'Prix fixe',
   pricingAmount: `${eurRange(prices.audit.min, prices.audit.max, 'fr')} HT`,
-  pricingSub: '1 à 2 semaines. Nous facturons la totalité à la signature et démarrons à réception du règlement. Le prix dépend du nombre de sources et d’indicateurs à recalculer.',
+  pricingSub: '1 à 2 semaines entre le lancement et le rapport. L’essentiel s’organise autour de votre équipe : les accès, quelques entretiens, deux ou trois points d’étape. Nous facturons la totalité à la signature et démarrons à réception du règlement. Le prix dépend du nombre de sources et d’indicateurs à recalculer.',
   leadsHeading: 'Ce que l’audit permet ensuite.',
   leadsIntro: 'Les verdicts décident de la suite. Vous pouvez aussi vous arrêter à l’audit.',
   notFitHeading: 'Quand l’audit n’est pas la bonne option.',
@@ -129,9 +129,9 @@ const copy: Copy = {
   ],
   faqHeading: 'Questions fréquentes.',
   metaTitle: 'Audit data Google Cloud et BigQuery | Nimzo Data',
-  metaDescription: 'Audit payant de votre plateforme data en 1 à 2 semaines : constats classés par gravité, verdict sur chaque partie, prix fixe pour la suite. Le rapport est à vous.',
+  metaDescription: 'Audit payant de votre plateforme data, rapport en 1 à 2 semaines : constats classés par gravité, verdict sur chaque partie, prix fixe pour la suite. Le rapport est à vous.',
   heroTitle: 'Avant de construire ou de corriger,<br>sachez sur quoi reposent vos chiffres.',
-  heroSubtitle: 'Un audit payant, en 1 à 2 semaines, de tout ce qui produit vos chiffres aujourd’hui : des fichiers Excel à l’entrepôt de données hérité d’un ancien prestataire. Vous repartez avec un verdict sur chaque partie de votre plateforme, de la collecte aux tableaux de bord, et un prix fixe pour la suite. Le rapport est à vous, quoi que vous décidiez.',
+  heroSubtitle: 'Un audit payant de tout ce qui produit vos chiffres aujourd’hui : des fichiers Excel à l’entrepôt de données hérité d’un ancien prestataire. En 1 à 2 semaines, vous avez un verdict sur chaque partie de votre plateforme, de la collecte aux tableaux de bord, et un prix fixe pour la suite. Le rapport est à vous, quoi que vous décidiez.',
   thFrom: 'Votre situation',
   thLook: 'Ce que nous regardons en premier',
   thSample: 'Exemple',
@@ -150,7 +150,7 @@ const copy: Copy = {
   leadImproveLink: 'Voir l’Amélioration',
   leadNothingEyebrow: 'Votre équipe prend le relais',
   leadNothingTitle: 'L’audit seul',
-  leadNothingBody: 'Le rapport vous appartient. Votre équipe ou un autre prestataire peut en appliquer les recommandations, et les constats classés indiquent par où commencer. Si la plateforme est en assez bon état, nous pouvons aussi en assurer le support.',
+  leadNothingBody: 'Le rapport vous appartient. Votre équipe ou un autre prestataire peut en appliquer les recommandations, et les constats classés indiquent par où commencer. Si votre équipe s’en charge, chaque offre de Support comprend la relecture de ses modifications, dès que la plateforme est en assez bon état.',
 };
 
 export default copy;

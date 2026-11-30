@@ -39,7 +39,7 @@ const copy: Copy = {
   waysHeading: 'Deux façons de commencer.',
   way1Eyebrow: '01 · Après notre audit',
   way1Title: 'Le plan est déjà découpé en projets.',
-  way1BodyHtml: `L’<a href="${href('audit', 'fr')}" class="inline-link">audit</a> liste les projets dans l’ordre et chiffre le premier, à prix fixe valable 30 jours. Il indique aussi les tâches que votre équipe peut faire elle-même. Pas besoin d’appel découverte, le travail commence à la signature.`,
+  way1BodyHtml: `L’<a href="${href('audit', 'fr')}" class="inline-link">audit</a> liste les projets dans l’ordre et chiffre le premier, à prix fixe valable 30 jours. Pas besoin d’appel découverte, le travail commence à la signature.`,
   way2Eyebrow: '02 · Vous connaissez déjà le périmètre',
   way2Title: 'Vous le décrivez, nous le chiffrons.',
   way2Body: 'Vous nous dites ce qu’il faut corriger ou ajouter. Nous en discutons lors de l’appel découverte, ou d’un second appel pour vérifier quelques points, puis nous envoyons un devis à prix fixe. Les deux appels sont gratuits. Si c’est plus gros qu’un projet, nous vous le disons et recommandons d’abord un audit.',
